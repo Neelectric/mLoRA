@@ -65,5 +65,5 @@ class DoRA(LoRA):
         return weight_norm
 
     @override
-    def get_all_tensors(self) -> torch.List[torch.Tensor]:
+    def get_all_tensors(self) -> list[torch.Tensor]:
         return [self.lora_a_, self.lora_b_, self.magnitude_]
